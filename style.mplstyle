@@ -1,0 +1,36 @@
+# axes
+axes.titlesize: 15
+axes.labelsize: 10 
+axes.edgecolor: black
+axes.facecolor: None
+# lines
+lines.marker: o
+lines.markersize: 8
+lines.markeredgecolor: navy
+lines.markerfacecolor: skyblue
+lines.linewidth: 1.5
+lines.color: navy
+
+# xtick
+xtick.direction: inout
+xtick.minor.visible: True
+xtick.major.size: 6
+xtick.minor.size: 3
+xtick.top: True
+
+# ytick
+ytick.direction: inout
+ytick.minor.visible: True
+ytick.major.size: 6
+ytick.minor.size: 3
+ytick.right: True
+
+# font
+font.family: Times New Roman
+
+# figure
+figure.dpi: 300
+
+# markers
+patch.edgecolor: navy
+patch.facecolor: skyblue
